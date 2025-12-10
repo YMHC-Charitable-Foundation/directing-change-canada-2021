@@ -1,0 +1,488 @@
+/*
+Theme Name: Directing Change AAS
+Theme URI: http://youthaas.directingchange.org/
+description: >-
+  Theme for the directing change video contest AAS version. Child of twentynineteen.
+Author: Jesse Rowe
+Author URI: http://youthaas.directingchange.org/
+Template: twentynineteen
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Tags: light, dark, two-columns, right-sidebar, responsive-layout, accessibility-ready
+Text Domain: directing-change-aas
+*/
+.judge-table td {
+    border: none;
+    padding-left: 5%;
+}
+.home-film-box {
+    border: solid 1px rgb(186,0,255);
+    margin-top: 35px;
+    text-align: center;
+    line-height: 1.6;
+    margin-left: -20px;
+    margin-right: 10px;
+}
+.main-navigation .main-menu > li > a {
+    color: #B8C68A;
+    margin: 0;
+}
+.main-navigation .main-menu > li > a:hover {
+    color:#647138;
+}
+.top-menu-class {
+    height: 80px;
+    line-height: 80px;
+    background: #f1f2f2;
+    text-align: center;
+    z-index: 2;
+}
+#menu-top {
+    display: inline-flex;
+    list-style: none;
+    padding:0;
+    margin:0;
+    font-family: 'Open Sans', sans-serif;
+}
+#menu-top li {
+    padding: 5px;
+    line-height: 1;
+}    
+.top-menu-class ul li a{    
+    color: #7a7a7a;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+.social-navigation {
+    text-align: right;
+    margin-top: -45px;
+}
+.main-navigation {
+    text-align: center;
+}
+.menu-separator {
+    padding: 0;
+    margin: 0;
+}
+.header-shadow {
+    top: 0;
+    margin-top: 10px;
+    left: 0;
+    width: 100%;
+    height: 32px;
+    background: url(../dc-youthaas/images/header_shadow.png) repeat-x;
+    position: relative;
+    z-index: 100;
+}
+.header-image {
+    text-align: center;
+    margin-top: -30px;
+}
+.header-image img {
+    width: 1095px;
+}
+.entry-title {
+    text-align: center;
+    color: #545454;
+    font-weight: normal;
+}
+.entry .entry-title:before {
+    display: none;
+}
+.site-header {
+	padding: 0;
+}
+.main-menu {
+	text-align: center;
+	font-family: 'Open Sans', sans-serif;
+	font-size: 17px;
+	text-transform: uppercase;
+}
+.site-title, .site-description {
+	display: none;
+}
+.button_orange, .button_green, .button_purple {
+    display: block;
+    width: 160px;
+    height: 35px;
+    line-height: 34px;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+    text-align: center;
+    font-family: 'Open Sans', sans-serif;
+	font-size: 17px;
+	text-transform: uppercase;
+	min-width: 160px;
+}
+.button_purple {
+    background: url(../dc-youthaas/images/AASBcenter.png) repeat-x;
+}
+.button_orange {
+    background: url(../dc-youthaas/images/obc.png) repeat-x;
+}
+.button_green {
+    background: url(../dc-youthaas/images/bcenter.png) repeat-x;
+}
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+.bleft {
+    position : absolute;
+    top : 0;
+    left : -6px;
+    display : block;
+    float : left;
+    width : 6px;
+    height : 35px;
+    background : url(../dc-youthaas/images/bleft.png) no-repeat;
+}
+.bright {
+    position : absolute;
+    top : 0;
+    right : -7px;
+    display : block;
+    float : right;
+    width : 7px;
+    height : 35px;
+    background : url(../dc-youthaas/images/bright.png) no-repeat;
+}
+.bcenter {
+    display : block;
+    float : left;
+    width : 138px;
+    height : 35px;
+}
+.b_desc {
+    display : block;
+    font-size : 16px;
+    color : #545454;
+    line-height : normal;
+    text-transform: none;
+    margin-top: 15px;
+}
+a:hover {
+    text-decoration: none;
+    opacity: .7;
+    color: #fff;
+}
+.entry .entry-content a {
+    text-decoration: none;
+    color: rgb(148,198,63);
+}
+.entry .entry-content .wp-block-button a, .entry .entry-content .dc-cat-purple
+{
+    color: #fff;
+}
+h2:before {
+    display: none;
+}
+.wp-block-button {
+    margin-left: calc(50% - 80px);
+}
+.wp-block-column {
+    min-width: 180px;
+    min-height: 160px;
+    padding-left: 2.5%;
+}
+.entry .entry-content .wp-block-image .aligncenter img {
+        margin: 0 auto;
+        max-width: 100%;
+}
+body {
+    font-size: 18px;
+}
+.dc-cat-green {
+    background : url(../dc-youthaas/images/block_green.png) no-repeat;
+}
+.dc-cat-orange {
+    background : url(../dc-youthaas/images/block_orange.png) no-repeat;
+}
+.dc-cat-purple {
+    background : url(../dc-youthaas/images/block_purple.png) no-repeat;
+}
+.dc-cat-orange, .dc-cat-green, .dc-cat-purple {
+    text-align: center;
+    height: 97px;
+    width: 182px;
+    padding-top: 30px;
+    color: #fff;
+    font-weight: 700;
+    font-size: medium;
+}
+.in-content-container {
+    background : #e9e9e9;
+    padding : 30px;
+    border-radius : 3px;
+    box-shadow : 0 0 3px #fff;
+    position : relative;
+    margin-bottom : 10px;
+}
+.plus {
+    background : url(../dc-youthaas/images/plus.png) no-repeat;
+    position : absolute;
+    top : 10px;
+    right : 10px;
+    display : block;
+    width : 22px;
+    height : 22px;
+}
+.minus {
+    background : url(../dc-youthaas/images/minus.png) no-repeat;
+    position : absolute;
+    top : 10px;
+    right : 10px;
+    display : block;
+    width : 22px;
+    height : 22px;
+}
+.slide {
+    font-size : 14px;
+    color : #545454;
+    display : none;
+    padding-top : 15px;
+}
+.in_other_content_container {
+    text-align : right;
+}
+in_other_content_container .top {
+    cursor : pointer;
+    display : block;
+    width : 22px;
+    height : 22px;
+    background : url(../dc-youthaas/images/top.png) no-repeat;
+    float : right;
+    margin : 0 10px;
+    position : relative;
+    z-index : 10;
+}
+.block-purple {
+    background: rgb(186,0,255);
+    padding: 20px;
+    margin: 0;
+}
+.block-green {
+    background: rgb(123,167,35);
+    padding: 20px;
+    margin: 0;
+}
+
+.widget-area {
+    background: rgb(244,176,67);
+}
+.home-film-reel {
+    margin: 0;
+    height: 207px;
+    background: url(../dc-youthaas/images/filmstrip-sm.png) repeat-x;
+    color: #fff;
+}
+.sidebar {
+    margin : 3px 0;
+    border : #dee0e0 solid 3px;
+    text-align : center;
+    padding : 8px;
+    border-radius : 3px;
+    background : #edeeee;
+    background : linear-gradient(#fff, #edeeee);
+}
+a.button_grey {
+    display : block;
+    width : 140px;
+    height : 30px;
+    line-height : 30px;
+    text-transform : uppercase;
+    font-weight : bold;
+    font-size : 17px;
+    color : #7e7e7e;
+    text-shadow : 2px 2px 2px #ccc;
+    background : url(../dc-youthaas/images/grey_center.png) repeat-x;
+    position : relative;
+    text-align : center;
+    margin : 4px auto;
+}
+    a.button_grey span.bleft {
+    position : absolute;
+    top : 0;
+    left : -6px;
+    display : block;
+    float : left;
+    width : 6px;
+    height : 30px;
+    background : url(../dc-youthaas/images/grey_left.png) no-repeat;
+}
+a.button_grey span.bright {
+    position : absolute;
+    top : 0;
+    right : -6px;
+    display : block;
+    float : right;
+    width : 6px;
+    height : 30px;
+    background : url(../dc-youthaas/images/grey_right.png) no-repeat;
+}
+.sidebar_content {
+    color : #545454;
+    font-size : 15px;
+}
+.sidebar {
+    min-width: 180px;
+}
+.footer-img {
+    max-width: 33%;
+    height:110px;
+    margin: 0 auto;
+}
+.entry-footer {
+    display: none;
+}
+#colophon .widget-area {
+    margin: 0 auto;
+    max-width: 1095px;
+}
+.entry .entry-content .wp-block-separator, .entry .entry-content hr {
+    max-width: 100%;
+}
+.entry .entry-content .wp-block-columns .wp-block-column > *:last-child {
+    margin-bottom: 25px;
+}
+#post-14 > div > hr, .home-page-icon-sep {
+    max-width: 80%;
+    margin-bottom: -55px;
+    margin-left: 10%;
+    display: none;
+}
+.entry .entry-content > .wp-block-nextend-smartslider3, .entry .entry-content > .block-purple {
+    margin: 0;
+}
+.form-selection-block {
+    width: 50%;
+    min-width: 290px;
+    border-radius: 10px;
+}
+.breadcrumbs {
+    text-align : center;
+    margin-top : 25px;
+}
+.breadcrumbs a {
+    text-decoration : none;
+    font-size : 18px;
+    color : #b0b0b0;
+}
+.breadcrumbs .active {
+    text-decoration : none;
+    font-size : 18px;
+    color : #545454;
+    font-weight: 700;
+}
+.error-404,.not-found {
+    margin-top: 30px;
+}
+.lifeline-phone, .lifeline-phone > a {
+    font-size: 2.0em;
+    font-weight: 700;
+    color: rgb(244,182,51);
+    margin: 0;
+    /*white-space: nowrap;*/
+}
+@media only screen and (min-width: 1230px) {
+    #post-14 > div > hr, .home-page-icon-sep {
+		max-width: 100%;
+        display: flex;
+    }
+    .entry .entry-content, .entry .entry-summary {
+        max-width: 1095px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+}
+.entry .entry-content, .entry .entry-summary {
+    max-width: 1095px;
+    margin: 0 auto;
+    padding: 0;
+}
+.entry .entry-content p {
+    padding: 0 10px;
+    font-size: 18px;
+}
+.site-info {
+    display: none;
+}
+.wp-block-columns {
+        flex-wrap: wrap;
+}
+@media only screen and (min-width: 1168px) {
+    .entry .entry-content > * {
+		max-width: 100%;
+	}
+	#colophon .widget-column .widget {
+	    width: 50%;
+	    margin: 0;
+	    text-align: center;
+	    background: url(https://dcc21.edu.ngo/wp-content/uploads/2020/09/footer_bg_wh.jpg);
+	    height: 410px;
+	}
+	.footer-image-left {
+	    margin-top: 110px;    
+	}
+	.footer-image-right {
+	    margin-top: 120px;
+	}
+	.entry .entry-content .wp-block-columns .wp-block-image > img:not(.alignwide):not(.alignfull), .entry .entry-content .wp-block-columns .wp-block-image > figure {
+        max-width: 160px;
+	}
+}
+@media only screen and (min-width: 782px) {
+    .entry .entry-content .wp-block-columns .wp-block-column:not(:first-child) {
+        margin-left: 30px;
+        flex-wrap: wrap;
+    }
+}
+@media only screen and (min-width: 768px) {
+    .entry .entry-content .wp-block-columns .wp-block-column:not(:first-child) {
+        margin-left: 0;
+        flex-wrap: wrap;
+    }
+    .entry .entry-content .wp-block-columns {
+        flex-wrap: wrap;
+    }
+    .top-menu-class {
+        height: 50px;
+        line-height: 50px;
+    }
+    .entry .entry-content > *, .entry .entry-summary > *, .entry .entry-summary > .wp-block-group > .wp-block-group__inner-container > *, 
+    .entry .entry-content > .wp-block-group > .wp-block-group__inner-container > * {
+        max-width: 100%
+    }
+    .error-404.not-found .page-content, .no-results.not-found .page-content, .archive .page-header, .search .page-header, .error404 .page-header {
+        max-width: 1095px;
+        margin: 0 auto;
+        padding: 0;
+    }
+    .entry .entry-content > iframe[style] {
+        max-width: 1095px;
+        margin: 0 auto;
+    }
+    .entry .entry-content .wp-block-columns .wp-block-image > img:not(.alignwide):not(.alignfull), .entry .entry-content .wp-block-columns .wp-block-image > figure {
+        max-width: 160px;
+	}
+}
+@media only screen and (min-width: 600px) {
+    .entry .entry-content .wp-block-columns .wp-block-column:not(:first-child) {
+        margin-left: 0;
+    }
+    .left-sidebar-block {
+        margin-right: 30px;   
+    }
+    .wp-block-button {
+        margin-left: 0;
+    }
+}
+#colophon .widget-column .widget {
+    text-align: center;
+}
+.noLabelFormField > .gfield_label {
+    display: none;
+} 
